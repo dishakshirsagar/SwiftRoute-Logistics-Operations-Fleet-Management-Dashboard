@@ -1,2 +1,4 @@
 # SwiftRoute-Logistics-Operations-Fleet-Management-Dashboard
-Power BI Logistics &amp; Fleet Management Dashboard analyzing operational KPIs, hub performance, driver efficiency, and fleet health to identify bottlenecks, monitor delivery performance, and support data-driven business decisions.
+
+📌 Overview
+This project involves the development of a comprehensive Power BI dashboard designed to streamline logistics operations and fleet management. The dashboard provides actionable insights into operational KPIs, hub performance, driver efficiency, and fleet health, enabling data-driven decision-making for logistics managers.
