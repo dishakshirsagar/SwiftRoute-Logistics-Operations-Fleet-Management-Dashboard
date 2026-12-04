@@ -17,3 +17,5 @@ This project involves the development of a comprehensive Power BI dashboard desi
 - Extracted and transformed raw logistics data using Power Query to ensure data integrity.
 - Created a robust data model to support multi-dimensional analysis across different logistics facets.
 - Implemented DAX measures to calculate real-time performance metrics and historical comparisons.
+
+📈 Key Findings
